@@ -1,6 +1,6 @@
 cask "ltbox" do
-  version "3.3.5"
-  sha256 "3f8f30ec23fb3804add4d8726b62c21181630dea16f109a297c5c59876eb54d6"
+  version "3.3.6"
+  sha256 "0ce53c035495de465677a0b215b4f520626ccda45da28f3cf49fc555ee23b686"
 
   url "https://github.com/miner7222/LTBox/releases/download/v#{version}/LTBox-macos_universal-v#{version}.tar.gz"
   name "LTBox"

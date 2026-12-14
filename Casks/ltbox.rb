@@ -32,7 +32,7 @@ cask "ltbox" do
           "--preserve-metadata=entitlements",
           "--sign",
           "-",
-          "LTBox.app",
+          "{{staged_path}}/LTBox.app",
         ]
   end
 
